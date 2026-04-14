@@ -1,0 +1,65 @@
+@import '../../variables.css';
+
+.vision-page {
+  background: #fff8f1;
+}
+
+.vision-intro {
+  text-align: center;
+  margin-bottom: var(--win-dia-spacing-4xl);
+}
+
+.vision-label {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  background: #fff4e7;
+  border-radius: var(--win-dia-radius-full);
+  color: #b65a2b;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: var(--win-dia-spacing-sm);
+}
+
+.vision-intro h1 {
+  margin-bottom: var(--win-dia-spacing-md);
+  color: #3f2816;
+}
+
+.vision-intro p {
+  max-width: 740px;
+  margin: 0 auto;
+  color: #6d5240;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--win-dia-spacing-3xl);
+}
+
+.vision-grid article {
+  padding: var(--win-dia-spacing-2xl);
+  border-radius: var(--win-dia-radius-xl);
+  background: #fff;
+  box-shadow: var(--win-dia-shadow-md);
+  border: 1px solid rgba(206, 153, 103, 0.18);
+}
+
+.vision-grid h2 {
+  margin-bottom: var(--win-dia-spacing-md);
+  color: #4a3120;
+}
+
+.vision-grid p {
+  color: #6b5140;
+  line-height: 1.75;
+}
+
+@media (max-width: 980px) {
+  .vision-grid {
+    grid-template-columns: 1fr;
+  }
+}

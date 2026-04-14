@@ -1,0 +1,104 @@
+.track-order-page {
+  padding: 4rem 0;
+}
+
+.track-order-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.track-order-hero {
+  display: grid;
+  gap: 1rem;
+}
+
+.track-order-hero h1 {
+  font-size: clamp(2.4rem, 3vw, 3rem);
+  line-height: 1.05;
+}
+
+.track-form {
+  margin-top: 1.75rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.track-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-weight: 600;
+}
+
+.track-form input {
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.track-order-status {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.status-card {
+  background: var(--surface);
+  border-radius: 28px;
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.status-card h2 {
+  margin-bottom: 1rem;
+}
+
+.tracking-steps {
+  display: grid;
+  gap: 1rem;
+}
+
+.tracking-step {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.tracking-step.active {
+  border-color: var(--primary);
+  background: rgba(85, 118, 88, 0.08);
+}
+
+.step-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: var(--primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+}
+
+.tracking-step h3 {
+  margin-bottom: 0.35rem;
+}
+
+.tracking-step p {
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .track-order-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
